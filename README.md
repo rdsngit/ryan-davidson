@@ -22,6 +22,9 @@ I design and implement solutions for web applications and APIs, collaborating wi
 
 ## Experience
 
+**Product Engineer** - Tussell Ltd (Remote & London)
+_Jan 2025 - Present_
+
 **Software Engineer** - Krystal Hosting Ltd (Remote & London)
 _Sept 2022 - July 2025_
 
