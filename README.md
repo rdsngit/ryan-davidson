@@ -25,6 +25,13 @@ I design and implement solutions for web applications and APIs, collaborating wi
 **Product Engineer** - Tussell Ltd (Remote & London)
 _Jan 2025 - Present_
 
+- Contributing to the security of the Ruby on Rails applications by addressing the causes of vulnerabilities and achieving A* grade in the 2026 pen test.
+- Carried out leadership of the technical specification and implementation of the feature to match calloff contracts to framework lots, including architectural diagrams, epics, and detailed tickets for the engineering team to work on.
+- Mentored junior engineers in the team by pair programming on tickets, giving directions on technical approaches, and sharing approaches for the Software Development Life Cycle that they can follow and use to work independently.
+- Contributed to recruitment of new staff by working on the details used for the job description and supporting the sifting process through applicants and plan interviews.
+- Upgrading code libraries, including the Ruby on Rails versions, to eliminate technical debt, use the latest internet technologies, and improve security and performance.
+
+
 **Software Engineer** - Krystal Hosting Ltd (Remote & London)
 _Sept 2022 - July 2025_
 
